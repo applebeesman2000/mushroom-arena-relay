@@ -1,12 +1,8 @@
 {
-    "name": "rmmz-game",
-    "main": "index.html",
-    "chromium-args": "--force-color-profile=srgb",
-    "window": {
-        "title": "Project3",
-        "width": 816,
-        "height": 624,
-        "position": "center",
-        "icon": "icon/icon.png"
-    }
+  "name": "mushroom-arena-relay",
+  "version": "1.0.0",
+  "description": "Relay server for the Mushroom City online Arena",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
 }
